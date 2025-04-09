@@ -1,4 +1,4 @@
-Weekly Update #1 (4/3 to 4/10)
+Weekly Update #1 (4/3 to 4/10, 2025)
 
 ### **(4/3) Attended the first online class**
 
