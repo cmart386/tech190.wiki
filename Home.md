@@ -9,3 +9,7 @@ I made a Github account, signed up for Unity, and got my passwords and stuff set
 ### **(4/7) Started frappy bird project!**
 
 Started working on re-drawing the sprites used in the frappy bird video in aseprite! I think I should be done with the videogame by the 10th. And I also think I'm going to focus on making an easier game for the final. Instead of the deadly-baseball game, I'll most likely make a survival round-based arena game! I'll still keep the post-apocalyptic junker-esque setting, but I'll likely implement robots in some kind of way to the story as well. But essentially, just a basic round based 'beat-em-up' that gets progressively harder the longer you survive the arena. I'll update you with any progress on the frappy bird project next though!
+
+### **(4/9) Frappy bird project finished + final project plans!**
+
+Essentially finished the frappy bird project, all that's left is to submit a video and export the project to a .zip . Now I can focus solely on my final project; _Infini-pit_. An endless beat em' up survival game that takes place in an arena-pit! I think I'll be able to thoroughly explain the game's mechanics and my vision in class. I'll give you an update after class tomorrow. 
