@@ -13,3 +13,7 @@ Started working on re-drawing the sprites used in the frappy bird video in asepr
 ### **(4/9) Frappy bird project finished + final project plans!**
 
 Essentially finished the frappy bird project, all that's left is to submit a video and export the project to a .zip . Now I can focus solely on my final project; _Infini-pit_. An endless beat em' up survival game that takes place in an arena-pit! I think I'll be able to thoroughly explain the game's mechanics and my vision in class. I'll give you an update after class tomorrow. 
+
+### **(4/10) Presented Infini-Pit & Got Good Feedback!**
+
+I have alot of ideas for my videogame, and I know how to start making my GDD writing properly, as well as how to implement everything I want for my game. Next week I'll focus on implementation and writing all of my ideas down!
